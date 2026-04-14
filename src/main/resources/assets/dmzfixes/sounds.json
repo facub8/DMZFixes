@@ -1,0 +1,194 @@
+{
+  "cbeam1s": {
+    "sounds": [
+      {
+        "name": "dmzfixes:cbeam1s",
+        "stream": false
+      }
+    ]
+  },
+  "cbeam2s": {
+    "sounds": [
+      {
+        "name": "dmzfixes:cbeam2s",
+        "stream": false
+      }
+    ]
+  },
+  "cbeam3s": {
+    "sounds": [
+      {
+        "name": "dmzfixes:cbeam3s",
+        "stream": false
+      }
+    ]
+  },
+  "cbeam4s": {
+    "sounds": [
+      {
+        "name": "dmzfixes:cbeam4s",
+        "stream": false
+      }
+    ]
+  },
+  "cbeam5s": {
+    "sounds": [
+      {
+        "name": "dmzfixes:cbeam5s",
+        "stream": false
+      }
+    ]
+  },
+  "cbeam6s": {
+    "sounds": [
+      {
+        "name": "dmzfixes:cbeam6s",
+        "stream": false
+      }
+    ]
+  },
+  "cbeam7s": {
+    "sounds": [
+      {
+        "name": "dmzfixes:cbeam7s",
+        "stream": false
+      }
+    ]
+  },
+  "fbeam1s": {
+    "sounds": [
+      {
+        "name": "dmzfixes:fbeam1s",
+        "stream": false
+      }
+    ]
+  },
+  "fbeam2s": {
+    "sounds": [
+      {
+        "name": "dmzfixes:fbeam2s",
+        "stream": false
+      }
+    ]
+  },
+  "fbeam3s": {
+    "sounds": [
+      {
+        "name": "dmzfixes:fbeam3s",
+        "stream": false
+      }
+    ]
+  },
+  "fbeam4s": {
+    "sounds": [
+      {
+        "name": "dmzfixes:fbeam4s",
+        "stream": false
+      }
+    ]
+  },
+  "fbeam5s": {
+    "sounds": [
+      {
+        "name": "dmzfixes:fbeam5s",
+        "stream": false
+      }
+    ]
+  },
+  "cdisk1s": {
+    "sounds": [
+      {
+        "name": "dmzfixes:cdisk1s",
+        "stream": false
+      }
+    ]
+  },
+  "cdisk2s": {
+    "sounds": [
+      {
+        "name": "dmzfixes:cdisk2s",
+        "stream": false
+      }
+    ]
+  },
+  "disckill": {
+    "sounds": [
+      {
+        "name": "dmzfixes:disckill",
+        "stream": false
+      }
+    ]
+  },
+  "disc_fire": {
+    "sounds": [
+      {
+        "name": "dmzfixes:disc_fire",
+        "stream": false
+      }
+    ]
+  },
+  "bigbang_fire": {
+    "sounds": [
+      {
+        "name": "dmzfixes:bigbang_fire",
+        "stream": false
+      }
+    ]
+  },
+  "deathball_charge": {
+    "sounds": [
+      {
+        "name": "dmzfixes:deathball_charge",
+        "stream": false
+      }
+    ]
+  },
+  "deathball_fire": {
+    "sounds": [
+      {
+        "name": "dmzfixes:deathball_fire",
+        "stream": false
+      }
+    ]
+  },
+  "finalflash_charge": {
+    "sounds": [
+      {
+        "name": "dmzfixes:finalflash_charge",
+        "stream": false
+      }
+    ]
+  },
+  "kiball_release": {
+    "sounds": [
+      {
+        "name": "dmzfixes:kiball_release",
+        "stream": false
+      }
+    ]
+  },
+  "basicbeam_fire": {
+    "sounds": [
+      {
+        "name": "dmzfixes:basicbeam_fire",
+        "stream": false
+      }
+    ]
+  },
+  "blast": {
+    "sounds": [
+      {
+        "name": "dmzfixes:blast",
+        "stream": false
+      }
+    ]
+  },
+  "hamehafire": {
+    "sounds": [
+      {
+        "name": "dmzfixes:hamehafire",
+        "stream": false
+      }
+    ]
+  }
+}
